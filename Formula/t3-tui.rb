@@ -1,17 +1,17 @@
 class T3Tui < Formula
   desc "Native terminal UI frontend for T3 Code"
   homepage "https://github.com/ducan-ne/t3.tui"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/ducan-ne/t3.tui/releases/download/v#{version}/t3-tui-darwin-arm64.tar.gz"
-      sha256 "9ddc067140ebb2d680f94a472e49193ad81ea7ebf292176b24c443583f01f2dc"
+      sha256 "4d7ce63ca6cce7b22b2d2f29b797afc946d64f3edd1d397310043859e0d5426b"
     end
     on_intel do
       url "https://github.com/ducan-ne/t3.tui/releases/download/v#{version}/t3-tui-darwin-x64.tar.gz"
-      sha256 "dbecfe204e97d09d2f78da95bfb8a278dc13a7d93f18f183f2cf1179c28feb49"
+      sha256 "2bcc06299fc380b18bc4c8b8d5804e0a12f62ebdaae2b4b057025c4de8c6b7c8"
     end
   end
 
@@ -24,11 +24,11 @@ class T3Tui < Formula
 
     on_arm do
       url "https://github.com/ducan-ne/t3.tui/releases/download/v#{version}/t3-tui-linux-arm64.tar.gz"
-      sha256 "f09c4bb62be340296e806bf1ce6900eea132db1dea9fe255b4d87c91df80db77"
+      sha256 "066a3c1111e3402a411142ba53274d66da6beb3c03bc3ffd75a41ac3773d8b79"
     end
     on_intel do
       url "https://github.com/ducan-ne/t3.tui/releases/download/v#{version}/t3-tui-linux-x64.tar.gz"
-      sha256 "b438a76e1b2568a7f4293451f18d97847a475bd0a1b1b82f15a09e1c4608ded5"
+      sha256 "0f019ced7c45957121192b36d340ef54bfe8037c84e223abccb0ab9073598fe0"
     end
   end
 
